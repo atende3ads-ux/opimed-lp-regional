@@ -50,46 +50,6 @@
   window.addEventListener('load', reveal);
   reveal();
 
-  /* ---------- 03 · Momentos: uma moldura, o conteúdo muda ---------- */
-  var frame = $('#frame');
-  if (frame) {
-    var pics = $$('img', frame);
-    var mBtns = $$('.moment-btn');
-    var cap = $('#frame-caption');
-    var cur = 0, timer = null;
-    var show = function (i) {
-      cur = (i + pics.length) % pics.length;
-      pics.forEach(function (p, k) { p.classList.toggle('is-on', k === cur); });
-      mBtns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
-      if (cap) cap.textContent = mBtns[cur] ? mBtns[cur].textContent.trim() : '';
-    };
-    var stop = function () { if (timer) { clearInterval(timer); timer = null; } };
-    var play = function () { if (!reduce && !timer) timer = setInterval(function () { show(cur + 1); }, 3200); };
-    mBtns.forEach(function (b, k) { b.addEventListener('click', function () { stop(); show(k); }); });
-    frame.addEventListener('click', function () { stop(); show(cur + 1); });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) { en[0].isIntersecting ? play() : stop(); }, { threshold: 0.3 }).observe(frame);
-    }
-  }
-
-  /* ---------- 04 · Formatos ---------- */
-  var FORMATS = [
-    ['Microcanal (CIC)', 'Formato compacto, posicionado no canal auditivo.'],
-    ['Intracanal (ITC)', 'Modelo adaptado ao formato do canal auditivo.'],
-    ['Receptor no canal (RIC)', 'Formato discreto com receptor posicionado no canal auditivo.'],
-    ['Retroauricular (BTE)', 'Modelo posicionado atrás da orelha, com opções para diferentes necessidades auditivas.']
-  ];
-  var fBtns = $$('.format-btn');
-  var discImgs = $$('.disc img');
-  fBtns.forEach(function (b, k) {
-    b.addEventListener('click', function () {
-      fBtns.forEach(function (x, j) { x.setAttribute('aria-pressed', j === k ? 'true' : 'false'); });
-      discImgs.forEach(function (im, j) { im.classList.toggle('is-on', j === k); });
-      $('#fact-name').textContent = FORMATS[k][0];
-      $('#fact-text').textContent = FORMATS[k][1];
-    });
-  });
-
   /* ---------- 05 · Comparador de tecnologias ----------
      Valores da tabela oficial Opimed (publicada na LP Black Opimed 2026).
      0 = não indicado. Ordem: Essencial, Intermediária, Superior, Exclusiva. */
@@ -143,61 +103,16 @@
     update();
   }
 
-  /* ---------- 06 · Etapas ---------- */
-  var steps = $$('.step');
-  steps.forEach(function (st) {
-    var btn = $('.step__btn', st);
-    btn.addEventListener('click', function () {
-      steps.forEach(function (o) {
-        var open = o === st;
-        o.classList.toggle('is-open', open);
-        $('.step__btn', o).setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-    });
-  });
-
-  /* ---------- 09 · Unidades: mapa, rota e "aberta agora" ---------- */
+  /* ---------- 09 · Unidades: "Como chegar" abre a rota no Google Maps ---------- */
   var UNITS = {
-    oeste: { addr: 'Av. República do Líbano, 1775, Setor Oeste, Goiânia', name: 'Setor Oeste', hours: { wk: [8, 18], sat: [8, 12] } },
-    marista: { addr: 'Av. Mutirão, 2653, Setor Marista, Goiânia', name: 'Setor Marista', hours: { wk: [9, 19], sat: [9, 13] } }
+    oeste: 'Av. República do Líbano, 1775, Setor Oeste, Goiânia',
+    marista: 'Av. Mutirão, 2653, Setor Marista, Goiânia'
   };
-  var map = $('#map');
-  $$('[data-map]').forEach(function (b, _, all) {
-    b.addEventListener('click', function () {
-      var u = UNITS[b.getAttribute('data-map')];
-      all.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      map.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(u.addr) + '&z=15&output=embed';
-      map.title = 'Mapa da Opimed ' + u.name;
-    });
-  });
   $$('[data-route]').forEach(function (a) {
-    var u = UNITS[a.getAttribute('data-route')];
-    a.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(u.addr);
+    var addr = UNITS[a.getAttribute('data-route')];
+    if (!addr) return;
+    a.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(addr);
     a.target = '_blank'; a.rel = 'noopener';
-  });
-  var nowInGoiania = function () {
-    try {
-      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
-      var o = {}; parts.forEach(function (p) { o[p.type] = p.value; });
-      return { day: o.weekday, h: Number(o.hour) % 24 + Number(o.minute) / 60 };
-    } catch (e) { var d = new Date(); return { day: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()], h: d.getHours() + d.getMinutes() / 60 }; }
-  };
-  var fmt = function (h) { return h + 'h'; };
-  $$('[data-status]').forEach(function (el) {
-    var u = UNITS[el.getAttribute('data-status')];
-    var n = nowInGoiania();
-    var range = n.day === 'Sun' ? null : (n.day === 'Sat' ? u.hours.sat : u.hours.wk);
-    if (range && n.h >= range[0] && n.h < range[1]) {
-      el.textContent = 'Aberta agora · até ' + fmt(range[1]);
-      el.classList.add('is-open');
-    } else {
-      var next;
-      if (range && n.h < range[0]) next = 'hoje às ' + fmt(range[0]);
-      else if (n.day === 'Sat' || n.day === 'Sun') next = 'segunda às ' + fmt(u.hours.wk[0]);
-      else if (n.day === 'Fri') next = 'sábado às ' + fmt(u.hours.sat[0]);
-      else next = 'amanhã às ' + fmt(u.hours.wk[0]);
-      el.textContent = 'Fechada · abre ' + next;
-    }
   });
 
   /* ---------- 11 · Vídeos: o player só carrega no clique ---------- */
@@ -225,7 +140,7 @@
       tel.value = out;
     });
     $$('[data-pick-unit]').forEach(function (a) {
-      a.addEventListener('click', function () { uni.value = a.getAttribute('data-pick-unit'); });
+      a.addEventListener('click', function () { if (uni) uni.value = a.getAttribute('data-pick-unit'); });
     });
     var setErr = function (input, msg) {
       var e = $('#' + input.getAttribute('aria-describedby'));
