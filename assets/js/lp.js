@@ -106,43 +106,37 @@
     ['Conversa em ruído alto', [0, 0, 0, 5]]
   ];
   var tbody = $('#tbl tbody');
-  var chips = $('#chips');
-  if (tbody && chips) {
+  var verdict = $('#verdict');
+  if (tbody && verdict) {
     var rate = function (n) {
-      if (!n) return '<span class="rate-none">Não indicado</span>';
+      if (!n) return '<span class="rate-none" role="img" aria-label="Não indicado">—</span>';
       var s = '<span class="rate" role="img" aria-label="' + n + ' de 5">';
       for (var i = 1; i <= 5; i++) s += '<i' + (i <= n ? ' class="on"' : '') + '></i>';
       return s + '</span>';
     };
-    tbody.innerHTML = SITUATIONS.map(function (row, r) {
-      return '<tr data-row="' + r + '"><th scope="row">' + row[0] + '</th>' +
-        row[1].map(function (v) { return '<td>' + rate(v) + '</td>'; }).join('') + '</tr>';
-    }).join('');
     var picked = { 0: true, 1: true };
-    chips.innerHTML = SITUATIONS.map(function (row, r) {
-      return '<button class="chip" type="button" data-sit="' + r + '" aria-pressed="' + (picked[r] ? 'true' : 'false') + '">' + row[0] + '</button>';
+    tbody.innerHTML = SITUATIONS.map(function (row, r) {
+      return '<tr data-row="' + r + '"><th scope="row"><button class="sit" type="button" data-sit="' + r + '" aria-pressed="' + (picked[r] ? 'true' : 'false') + '">' + row[0] + '</button></th>' +
+        row[1].map(function (v, c) { return '<td data-col="' + c + '">' + rate(v) + '</td>'; }).join('') + '</tr>';
     }).join('');
-    var lines = $('#verdict-lines');
-    var label = $('#verdict-label');
+    var heads = $$('#tbl thead th[data-col]');
     var update = function () {
       var sel = Object.keys(picked).filter(function (k) { return picked[k]; }).map(Number);
       $$('tr', tbody).forEach(function (tr) { tr.classList.toggle('is-pick', sel.indexOf(Number(tr.getAttribute('data-row'))) > -1); });
-      var good = LINES.filter(function (name, li) {
-        return sel.length && sel.every(function (r) { return SITUATIONS[r][1][li] >= 4; });
+      var fit = LINES.map(function (name, li) {
+        return sel.length > 0 && sel.every(function (r) { return SITUATIONS[r][1][li] >= 4; });
       });
-      if (!sel.length) {
-        label.textContent = 'Marque ao menos uma situação para comparar';
-        lines.innerHTML = '';
-      } else {
-        label.textContent = 'Linhas com 4 pontos ou mais em todas as situações marcadas';
-        lines.innerHTML = good.map(function (g) { return '<span>' + g + '</span>'; }).join('');
-      }
+      heads.forEach(function (th) { var c = Number(th.getAttribute('data-col')); th.classList.toggle('is-fit', fit[c]); th.classList.toggle('col-dim', sel.length > 0 && !fit[c]); });
+      $$('td', tbody).forEach(function (td) { var c = Number(td.getAttribute('data-col')); td.classList.toggle('col-dim', sel.length > 0 && !fit[c]); });
+      var good = LINES.filter(function (n, li) { return fit[li]; });
+      if (!sel.length) verdict.innerHTML = 'Marque ao menos uma situação.';
+      else verdict.innerHTML = 'Indicadas: ' + good.map(function (g) { return '<b>' + g + '</b>'; }).join('');
     };
-    $$('.chip', chips).forEach(function (c) {
-      c.addEventListener('click', function () {
-        var r = c.getAttribute('data-sit');
+    $$('.sit', tbody).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var r = b.getAttribute('data-sit');
         picked[r] = !picked[r];
-        c.setAttribute('aria-pressed', picked[r] ? 'true' : 'false');
+        b.setAttribute('aria-pressed', picked[r] ? 'true' : 'false');
         update();
       });
     });

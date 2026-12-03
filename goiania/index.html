@@ -220,26 +220,21 @@
       <div class="level rv" style="--i:3"><span class="level__mark" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><div><h3>Linha Exclusiva</h3><p>Recursos avançados para situações de escuta mais complexas, incluindo ambientes com maior intensidade de ruído.</p></div></div>
     </div>
 
-    <div class="compare">
-      <div class="compare__panel rv">
-        <h3>Compare as tecnologias</h3>
-        <p>Marque as situações que fazem parte da sua rotina.</p>
-        <div class="chips" id="chips" role="group" aria-label="Situações de escuta"></div>
-        <div class="verdict" aria-live="polite">
-          <p class="verdict__label" id="verdict-label">Linhas com melhor desempenho nas situações marcadas</p>
-          <div class="verdict__lines" id="verdict-lines"></div>
-          <p class="verdict__note">A indicação final é feita na avaliação auditiva.</p>
+    <div class="compare rv">
+      <div class="compare__bar">
+        <div>
+          <h3>Compare as tecnologias</h3>
+          <p>Toque nas situações da sua rotina.</p>
         </div>
+        <p class="compare__verdict" id="verdict" aria-live="polite"></p>
       </div>
-      <div class="rv" style="--i:1">
-        <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela de níveis de tecnologia por situação de escuta">
-          <table class="tbl" id="tbl">
-            <thead><tr><th scope="col">Situação de escuta</th><th scope="col"><span class="full">Essencial</span><span class="abbr" aria-hidden="true">Ess.</span></th><th scope="col"><span class="full">Intermediária</span><span class="abbr" aria-hidden="true">Int.</span></th><th scope="col"><span class="full">Superior</span><span class="abbr" aria-hidden="true">Sup.</span></th><th scope="col"><span class="full">Exclusiva</span><span class="abbr" aria-hidden="true">Exc.</span></th></tr></thead>
-            <tbody></tbody>
-          </table>
-        </div>
-        <p class="small tbl-note">Quanto mais pontos, maior o desempenho na situação. “Não indicado” (—) significa que o nível não é recomendado para aquela situação.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela de níveis de tecnologia por situação de escuta">
+        <table class="tbl" id="tbl">
+          <thead><tr><th scope="col">Situação de escuta</th><th scope="col" data-col="0"><span class="full">Essencial</span><span class="abbr" aria-hidden="true">Ess.</span></th><th scope="col" data-col="1"><span class="full">Intermediária</span><span class="abbr" aria-hidden="true">Int.</span></th><th scope="col" data-col="2"><span class="full">Superior</span><span class="abbr" aria-hidden="true">Sup.</span></th><th scope="col" data-col="3"><span class="full">Exclusiva</span><span class="abbr" aria-hidden="true">Exc.</span></th></tr></thead>
+          <tbody></tbody>
+        </table>
       </div>
+      <p class="small tbl-note">Mais pontos, melhor desempenho. Traço: não indicado. A indicação final sai da avaliação auditiva.</p>
     </div>
 
     <div class="levels-cta rv">
@@ -290,10 +285,10 @@
 <section class="home-try" aria-labelledby="ht-title">
   <div class="home-try__panel">
     <h2 class="rv" id="ht-title">Experimente o aparelho em casa <em>antes de pagar.</em></h2>
-    <div>
-      <div class="home-try__photo rv" style="--i:1"><img class="ken" src="../assets/img/hero-casal.webp" alt="Casal dançando e sorrindo na sala de casa" width="1920" height="1002" loading="lazy"></div>
+    <div class="home-try__media rv" style="--i:1">
+      <div class="home-try__photo"><img class="ken" src="../assets/img/hero-casal.webp" alt="Casal dançando e sorrindo na sala de casa" width="1920" height="1002" loading="lazy"></div>
+      <div class="home-try__ring" aria-hidden="true"></div>
     </div>
-    <div class="home-try__ring" aria-hidden="true"></div>
     <div class="home-try__text">
       <div class="copy rv">
         <p><strong>A escolha de um aparelho auditivo envolve conhecer como ele se adapta à sua rotina.</strong></p>
