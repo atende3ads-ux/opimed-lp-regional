@@ -130,7 +130,7 @@
       $$('td', tbody).forEach(function (td) { var c = Number(td.getAttribute('data-col')); td.classList.toggle('col-dim', sel.length > 0 && !fit[c]); });
       var good = LINES.filter(function (n, li) { return fit[li]; });
       if (!sel.length) verdict.innerHTML = 'Marque ao menos uma situação.';
-      else verdict.innerHTML = 'Indicadas: ' + good.map(function (g) { return '<b>' + g + '</b>'; }).join('');
+      else verdict.innerHTML = 'Indicadas: ' + good.map(function (g) { return '<b>' + g + '</b>'; }).join(' ');
     };
     $$('.sit', tbody).forEach(function (b) {
       b.addEventListener('click', function () {
