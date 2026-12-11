@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aparelhos Auditivos em Goiânia | Opimed</title>
+<meta name="description" content="Opimed em Goiânia: unidades no Setor Oeste e no Órion, no Setor Marista, experiência gratuita por 7 dias e acompanhamento especializado.">
+<!-- Homologação: fora da indexação. Retirar o noindex só na versão pública. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#252021">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="preload" as="font" type="font/ttf" href="../assets/fonts/Figtree-600.ttf" crossorigin>
+<link rel="preload" as="image" href="../assets/img/goiania-orion.webp" media="(min-width: 861px)">
+<link rel="preload" as="image" href="../assets/img/goiania-orion-mobile.webp" media="(max-width: 860px)">
+<link rel="stylesheet" href="../assets/css/lp-v2.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- Dados da cidade. lp-v2.js é comum a todas as cidades; tudo o que é de Goiânia fica aqui. -->
+<script>
+window.OPIMED_CIDADE = {
+  id: 'goiania', nome: 'Goiânia', uf: 'GO',
+  jornada: 'regional', versaoPagina: 'regional-v2',
+  /* Envio do formulário: endpoint do backend/CRM. Vazio = homologação (valida e vai para obrigado.html, sem enviar dados). */
+  endpointLead: '',
+  /* WhatsApp regional (preferência em aberto). Vazio até o link do Tintim chegar. */
+  whatsappRegional: '',
+  unidades: {
+    'setor-oeste': {
+      nome: 'Opimed Setor Oeste', titulo: 'Unidade Setor Oeste', bairro: 'Setor Oeste', prep: 'no',
+      whatsapp: '',
+      seo: { title: 'Aparelhos Auditivos no Setor Oeste, Goiânia | Opimed', description: 'Opimed Setor Oeste, em Goiânia: experiência gratuita por 7 dias, equipe especializada e acompanhamento.' },
+      faq: {
+        estacionar: 'No Setor Oeste, o estacionamento da loja é gratuito para todos e tem vaga reservada para pessoas idosas.',
+        cadeira: 'Sim. Loja térrea, com entrada sem degraus e cadeira de rodas disponível.',
+        onde: 'Av. República do Líbano, 1775, Setor Oeste, em frente ao INGOH. Confira os horários na seção da unidade.'
+      }
+    },
+    'setor-marista': {
+      nome: 'Opimed Órion (Setor Marista)', titulo: 'Unidade Órion', bairro: 'Órion (Setor Marista)', prep: 'no',
+      whatsapp: '',
+      seo: { title: 'Aparelhos Auditivos no Órion (Setor Marista), Goiânia | Opimed', description: 'Opimed Órion (Setor Marista), em Goiânia: experiência gratuita por 7 dias, equipe especializada e acompanhamento.' },
+      faq: {
+        estacionar: 'A Opimed tem convênio com estacionamentos em frente ao Órion. Antes da visita, fale com a equipe para saber onde estacionar e como usar a cortesia.',
+        cadeira: 'Sim. Acesso por elevador e cadeira de rodas disponível na loja.',
+        onde: 'Órion Business & Health Complex, Térreo 3. Av. Mutirão, 2653, Setor Marista. Confira os horários na seção da unidade.'
+      }
+    }
+  }
+};
+</script>
+
+<!-- Dados estruturados. Setor Oeste sem sábado. Conferir endereços e telefones com a Opimed antes da publicação. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalBusiness",
+      "@id": "#setor-oeste",
+      "name": "Opimed Setor Oeste",
+      "description": "Aparelhos auditivos em Goiânia, com experiência gratuita por 7 dias e acompanhamento fonoaudiológico.",
+      "telephone": "+55 62 3996-7700",
+      "address": { "@type": "PostalAddress", "streetAddress": "Av. República do Líbano, 1775", "addressLocality": "Goiânia", "addressRegion": "GO", "addressCountry": "BR" },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" }
+      ],
+      "brand": [{ "@type": "Brand", "name": "Widex" }, { "@type": "Brand", "name": "Signia" }]
+    },
+    {
+      "@type": "MedicalBusiness",
+      "@id": "#setor-marista",
+      "name": "Opimed Órion (Setor Marista)",
+      "description": "Aparelhos auditivos em Goiânia, com experiência gratuita por 7 dias e acompanhamento fonoaudiológico.",
+      "telephone": "+55 62 3996-7789",
+      "address": { "@type": "PostalAddress", "streetAddress": "Av. Mutirão, 2653, Órion Business & Health Complex, Térreo 3", "addressLocality": "Goiânia", "addressRegion": "GO", "addressCountry": "BR" },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00" }
+      ],
+      "brand": [{ "@type": "Brand", "name": "Widex" }, { "@type": "Brand", "name": "Signia" }]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5h2.7l1.4 4-2 1.3a11 11 0 0 0 6.5 6.5l1.3-2 4 1.4v2.7a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20V5.5a1.5 1.5 0 0 1 1.5-1.5h13l-3 4.5 3 4.5H6"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5V12l1.8-4.6A2 2 0 0 1 8.7 6h6.6a2 2 0 0 1 1.9 1.4L19 12v4.5"/><path d="M4 12h16v4.5H4zM7 19v-2.5M17 19v-2.5"/></g></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.5h16M6 20.5V5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 18 5v15.5"/><path d="M12 7v4M10 9h4M10 20.5v-4h4v4"/></g></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></g></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4l3 2"/></g></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 6.5a3 3 0 0 1-5.5 1.6"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1.2 1.6-1.2 2.6"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6v5.5c0 4.3 3 7.6 7 9 4-1.4 7-4.7 7-9V6Z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 4 3.5 8.5 12 13l8.5-4.5Z"/><path d="M3.5 12.5 12 17l8.5-4.5M3.5 16.5 12 21l8.5-4.5"/></g></symbol>
+  <symbol id="i-bateria" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M22 10.5v3M6.5 10.5v3M10 10.5v3M13.5 10.5v3"/></g></symbol>
+  <symbol id="i-bluetooth" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 7.5l10 9-5 4.5V3l5 4.5-10 9"/></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3M9.5 8h5M9.5 11h5M9.5 14h3"/></g></symbol>
+  <symbol id="i-ia" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l1.8 5 5 1.8-5 1.8-1.8 5-1.8-5-5-1.8 5-1.8Z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7Z" fill="currentColor"/></g></symbol>
+  <symbol id="i-gota" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.5s6 6.4 6 10.5a6 6 0 0 1-12 0c0-4.1 6-10.5 6-10.5Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-tune" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></g></symbol>
+  <symbol id="w-family" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="7.5" r="2.8"/><circle cx="16.5" cy="9" r="2.2"/><path d="M3 19a5 5 0 0 1 10 0M13 19a3.8 3.8 0 0 1 7.5 0"/></g></symbol>
+  <symbol id="w-tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M9 21h6M8 3l4 3 4-3"/></g></symbol>
+  <symbol id="w-friends" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h4l-.5 6a1.5 1.5 0 0 1-3 0L7 3zM13 3h4l-.5 6a1.5 1.5 0 0 1-3 0L13 3zM9 10.5V20M15 10.5V20M6.5 20h5M12.5 20h5"/></g></symbol>
+  <symbol id="w-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
+  <symbol id="w-work" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12.5h18"/></g></symbol>
+  <symbol id="w-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></symbol>
+  <symbol id="w-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h3.5l1.5 4.5-2 1.5a12 12 0 0 0 7 7l1.5-2 4.5 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-head is-dark" id="topo">
+  <div class="wrap">
+    <a class="site-head__logo" href="#topo" aria-label="Opimed Aparelhos Auditivos, voltar ao início"><img src="../assets/img/logo-opimed.png" alt="Opimed Aparelhos Auditivos" width="560" height="280"></a>
+    <nav aria-label="Seções da página">
+      <a href="#unidades">Unidades</a>
+      <a href="#primeira-visita">Primeira visita</a>
+      <a href="#aparelhos">Aparelhos</a>
+      <a href="#teste">Experimente grátis</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn btn--gold" href="#solicitar" data-cta="header" data-intencao="teste">Quero experimentar<span class="long">&nbsp;gratuitamente</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- 01 · PRIMEIRA DOBRA -->
+<section class="hero" id="inicio" aria-labelledby="hero-titulo">
+  <picture class="hero__bg" aria-hidden="true">
+    <source media="(max-width: 860px)" srcset="../assets/img/goiania-orion-mobile.webp">
+    <img src="../assets/img/goiania-orion.webp" alt="" width="1777" height="1914">
+  </picture>
+  <div class="hero__veil"></div>
+  <div class="hero__lens">
+    <picture>
+      <source media="(max-width: 860px)" srcset="../assets/img/goiania-orion-mobile.webp">
+      <img src="../assets/img/goiania-orion.webp" alt="Vista noturna de Goiânia a partir do Setor Marista, com o Complexo Órion iluminado" width="1777" height="1914">
+    </picture>
+  </div>
+  <div class="hero__ring" aria-hidden="true"></div>
+  <div class="hero__devices" aria-hidden="true">
+    <div class="device device--widex"><img src="../assets/img/hero-widex.webp" alt="" width="836" height="980"></div>
+    <div class="device device--signia"><img src="../assets/img/hero-signia.webp" alt="" width="540" height="720"></div>
+  </div>
+
+  <div class="wrap hero__copy">
+    <div class="hero__inner">
+      <p class="eyebrow" id="hero-eyebrow">Opimed em Goiânia</p>
+      <h1 id="hero-titulo">Aparelhos auditivos em Goiânia.</h1>
+      <p class="hero__promise">Uma Opimed perto de você.</p>
+      <p class="hero__text">Com acompanhamento fonoaudiológico, você pode experimentar o aparelho em casa por <strong>7 dias, gratuitamente</strong>, antes de decidir.</p>
+      <div class="btn-row">
+        <a class="btn btn--gold" id="hero-cta" href="#solicitar" data-cta="hero" data-intencao="teste">Quero experimentar gratuitamente</a>
+        <a class="btn btn--ghost-light" href="#" data-acao="whatsapp" data-cta="hero"><svg aria-hidden="true"><use href="#i-wa"/></svg>Tire suas dúvidas pelo WhatsApp</a>
+      </div>
+      <p class="hero__units" id="hero-units"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-hero-units-label>Duas unidades em Goiânia:</span>
+        <a href="#unidade-setor-oeste" data-cta="hero_unidade" data-hero-unit="setor-oeste">Setor Oeste</a><span class="sep" aria-hidden="true" data-hero-unit-sep>·</span>
+        <a href="#unidade-setor-marista" data-cta="hero_unidade" data-hero-unit="setor-marista">Órion (Setor Marista)</a></p>
+    </div>
+  </div>
+  <div class="hero__facts">
+    <ul class="wrap" aria-label="Diferenciais">
+      <li>Especialistas em soluções auditivas</li>
+      <li>Experimente grátis por 7 dias</li>
+      <li>Acompanhamento fonoaudiológico</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 02 · DIFERENCIAIS -->
+<section class="sec sec--cream" id="diferenciais" aria-labelledby="dif-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Por que a Opimed</p>
+        <h2 class="h2 rv" id="dif-titulo">Mais segurança para você decidir</h2>
+      </div>
+      <p class="lead rv" style="--i:1">Conte em quais momentos você gostaria de ouvir melhor. A fonoaudióloga orienta a escolha e acompanha sua adaptação.</p>
+    </div>
+    <ul class="diffs" role="list">
+      <li class="diff rv"><span class="diff__icon" aria-hidden="true"><svg><use href="#i-history"/></svg></span><h3>Especialistas em audição</h3><p>Atendimento dedicado a aparelhos auditivos, com equipe especializada.</p></li>
+      <li class="diff rv" style="--i:1"><span class="diff__icon" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><h3>Experimente grátis por 7 dias</h3><p>Experimente o aparelho na sua rotina, com orientação especializada.</p></li>
+      <li class="diff rv" style="--i:2"><span class="diff__icon" aria-hidden="true"><svg><use href="#i-ear"/></svg></span><h3>Acompanhamento fonoaudiológico</h3><p>Retornos programados com fonoaudióloga para cuidar da sua adaptação.</p></li>
+      <li class="diff rv" style="--i:3"><span class="diff__icon" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3>Garantia conforme o modelo</h3><p>Condições apresentadas antes da sua decisão.</p></li>
+      <li class="diff rv" style="--i:4"><span class="diff__icon" aria-hidden="true"><svg><use href="#i-layers"/></svg></span><h3>Marcas reconhecidas</h3><p>Conheça e experimente opções de mais de uma marca antes de escolher.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 03 · UNIDADES -->
+<section class="sec" id="unidades" aria-labelledby="unidades-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv" id="unidades-eyebrow">Unidades em Goiânia</p>
+        <h2 class="h2 rv" id="unidades-titulo">Encontre a Opimed mais perto de você</h2>
+      </div>
+      <p class="lead rv" style="--i:1" id="unidades-lead">Em Goiânia, você pode escolher entre duas unidades. Confira os horários e veja como chegar.</p>
+    </div>
+
+    <div class="units" id="units">
+      <!-- Identificador de integração: setor-oeste -->
+      <article class="unit rv" id="unidade-setor-oeste" data-unit="setor-oeste" aria-labelledby="un-setor-oeste">
+        <div class="unit__photo"><img src="../assets/img/av-republica-do-libano.webp" alt="Avenida República do Líbano, no Setor Oeste, em Goiânia" width="1200" height="904" loading="lazy"></div>
+        <div class="unit__body">
+          <h3 id="un-setor-oeste">Unidade Setor Oeste</h3>
+          <dl class="unit__info">
+            <!-- [INTEGRAÇÃO] Trocar o link de busca pelo link exato da loja no Google Maps (perfil "Unidade República"). -->
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><dt>Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Opimed%20Aparelhos%20Auditivos%2C%20Av.%20Rep%C3%BAblica%20do%20L%C3%ADbano%2C%201775%2C%20Setor%20Oeste%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener noreferrer" data-acao="rota" data-unidade="setor-oeste" data-cta="card_endereco">Av. República do Líbano, 1775, Setor Oeste</a></dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-flag"/></svg><div><dt>Localização</dt><dd>Em frente ao INGOH.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-car"/></svg><div><dt>Estacionamento</dt><dd>Estacionamento próprio e gratuito para todos, com vaga reservada para pessoas idosas.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-building"/></svg><div><dt>Acessibilidade</dt><dd>Loja térrea, com entrada sem degraus e cadeira de rodas disponível.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><dt>Horário</dt><dd>Segunda a sexta, das 8h às 18h</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><dt>Telefone</dt><dd><a class="tel" href="tel:+556239967700" data-acao="telefone" data-unidade="setor-oeste" data-cta="card_unidade">(62) 3996-7700</a></dd></div></div>
+          </dl>
+          <div class="unit__actions">
+            <a class="btn btn--dark" href="#solicitar" data-cta="card_unidade" data-pref-unidade="setor-oeste" data-intencao="unidade">Quero experimentar nesta unidade</a>
+            <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Opimed%20Aparelhos%20Auditivos%2C%20Av.%20Rep%C3%BAblica%20do%20L%C3%ADbano%2C%201775%2C%20Setor%20Oeste%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener noreferrer" data-acao="rota" data-unidade="setor-oeste" data-cta="rota">Como chegar</a>
+            <a class="link" href="#" data-acao="whatsapp" data-unidade="setor-oeste" data-fixa data-cta="card_unidade">WhatsApp da unidade</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Identificador de integração: setor-marista -->
+      <article class="unit rv" style="--i:1" id="unidade-setor-marista" data-unit="setor-marista" aria-labelledby="un-setor-marista">
+        <div class="unit__photo"><img src="../assets/img/complexo-orion.webp" alt="Complexo Órion, no Setor Marista, em Goiânia" width="900" height="1455" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="unit__body">
+          <h3 id="un-setor-marista">Unidade Órion</h3>
+          <dl class="unit__info">
+            <!-- [INTEGRAÇÃO] Trocar o link de busca pelo link exato da loja no Google Maps (perfil "Unidade Órion"). -->
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><dt>Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Opimed%20Aparelhos%20Auditivos%2C%20%C3%93rion%20Business%20%26%20Health%20Complex%2C%20Av.%20Mutir%C3%A3o%2C%202653%2C%20Setor%20Marista%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener noreferrer" data-acao="rota" data-unidade="setor-marista" data-cta="card_endereco">Órion Business &amp; Health Complex, Térreo 3<br>Av. Mutirão, 2653, Setor Marista</a></dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-flag"/></svg><div><dt>Localização</dt><dd>A loja fica no mesmo piso do Laboratório Núcleo, perto dos elevadores. Você também pode entrar pela Av. Portugal, 1148, diretamente no Térreo 3.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-car"/></svg><div><dt>Estacionamento</dt><dd>A Opimed tem convênio com estacionamentos em frente ao Órion. Antes da visita, fale com a equipe para saber onde estacionar e como usar a cortesia.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-building"/></svg><div><dt>Acessibilidade</dt><dd>Acesso por elevador e cadeira de rodas disponível na loja.</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><dt>Horário</dt><dd>Segunda a sexta, das 9h às 19h<br>Sábado, das 9h às 13h</dd></div></div>
+            <div class="unit__row"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><dt>Telefone</dt><dd><a class="tel" href="tel:+556239967789" data-acao="telefone" data-unidade="setor-marista" data-cta="card_unidade">(62) 3996-7789</a></dd></div></div>
+          </dl>
+          <div class="unit__actions">
+            <a class="btn btn--dark" href="#solicitar" data-cta="card_unidade" data-pref-unidade="setor-marista" data-intencao="unidade">Quero experimentar nesta unidade</a>
+            <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Opimed%20Aparelhos%20Auditivos%2C%20%C3%93rion%20Business%20%26%20Health%20Complex%2C%20Av.%20Mutir%C3%A3o%2C%202653%2C%20Setor%20Marista%2C%20Goi%C3%A2nia%20-%20GO" target="_blank" rel="noopener noreferrer" data-acao="rota" data-unidade="setor-marista" data-cta="rota">Como chegar</a>
+            <a class="link" href="#" data-acao="whatsapp" data-unidade="setor-marista" data-fixa data-cta="card_unidade">WhatsApp da unidade</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="other-unit" id="other-unit" hidden></p>
+
+    <div class="units-help rv" id="units-help">
+      <p><strong>Qual unidade fica melhor para você?</strong>Nossa equipe ajuda a escolher e a planejar sua visita.</p>
+      <a class="link" href="#solicitar" data-cta="unidades_orientacao" data-pref-unidade="orientacao" data-intencao="orientacao">Quero ajuda para escolher a unidade</a>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · PRIMEIRA VISITA (por unidade) -->
+<section class="sec sec--cream" id="primeira-visita" aria-labelledby="visita-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Atendimento na unidade</p>
+        <h2 class="h2 rv" id="visita-titulo">Como será sua primeira visita?</h2>
+      </div>
+      <p class="lead rv" style="--i:1">Você pode vir à Opimed mesmo sem saber se precisa de um aparelho auditivo ou qual modelo escolher. A fonoaudióloga ajuda você a entender as opções a partir da sua avaliação.</p>
+    </div>
+
+    <div class="tabs rv" role="tablist" aria-label="Unidades" id="visit-tabs">
+      <button type="button" class="tab" role="tab" id="tab-setor-oeste" aria-controls="painel-setor-oeste" aria-selected="true" tabindex="0" data-aba="setor-oeste">Setor Oeste</button>
+      <button type="button" class="tab" role="tab" id="tab-setor-marista" aria-controls="painel-setor-marista" aria-selected="false" tabindex="-1" data-aba="setor-marista">Órion (Setor Marista)</button>
+    </div>
+
+    <!-- Quando houver vídeo da unidade ("Conheça a unidade", "Primeiro atendimento", "Convite"), ele substitui só o texto equivalente. -->
+    <div class="visit-panel" role="tabpanel" id="painel-setor-oeste" aria-labelledby="tab-setor-oeste" data-painel="setor-oeste">
+      <ol class="visit" role="list">
+        <li><h3>Ao chegar à unidade</h3><p>A unidade fica em frente ao INGOH. Se vier de carro, você pode usar o estacionamento gratuito da loja. A entrada é térrea e sem degraus. Nossa equipe recebe você e explica como será a consulta.</p></li>
+        <li><h3>A conversa com a fonoaudióloga</h3><p>Em que momentos é mais difícil ouvir? Pode ser ao telefone, em uma reunião ou à mesa com a família. A fonoaudióloga ouve seu relato, avalia sua audição e explica o resultado. Se um aparelho puder ajudar, vocês comparam as opções para a sua rotina.</p></li>
+        <li><h3>Como experimentar em casa</h3><p>Se houver indicação, você pode experimentar o aparelho em casa por 7 dias, gratuitamente. Perceba, por exemplo, se ficou mais fácil acompanhar uma conversa em família ou falar ao telefone. Na volta, a fonoaudióloga faz os ajustes com você. Não há compromisso de compra.</p></li>
+      </ol>
+      <div class="say">
+        <div class="say__score">
+          <h3>O que dizem sobre a Opimed Setor Oeste</h3>
+          <p class="score"><b>4,5</b><span class="stars" role="img" aria-label="Nota 4,5 de 5"><i></i><i></i><i></i><i></i><i class="half"></i></span><span>234 avaliações no Google</span></p>
+        </div>
+        <figure class="review">
+          <blockquote>“Empresa muito organizada e estruturada que parece procurar excelência no atendimento.”</blockquote>
+          <figcaption><b>Andre O.</b> · 2024 · Avaliação no Google</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="visit-panel" role="tabpanel" id="painel-setor-marista" aria-labelledby="tab-setor-marista" data-painel="setor-marista" hidden>
+      <ol class="visit" role="list">
+        <li><h3>Ao chegar à unidade</h3><p>Procure a Opimed no Térreo 3, no mesmo piso do Laboratório Núcleo. Pela entrada da Av. Portugal, você já chega nesse piso. Se vier pela Av. Mutirão, siga as indicações para o Térreo 3. Nossa equipe recebe você e explica como será a consulta.</p></li>
+        <li><h3>A conversa com a fonoaudióloga</h3><p>Em que momentos é mais difícil ouvir? Pode ser ao telefone, em uma reunião ou à mesa com a família. A fonoaudióloga ouve seu relato, avalia sua audição e explica o resultado. Se um aparelho puder ajudar, vocês comparam as opções para a sua rotina.</p></li>
+        <li><h3>Como experimentar em casa</h3><p>Se houver indicação, você pode experimentar o aparelho em casa por 7 dias, gratuitamente. Perceba, por exemplo, se ficou mais fácil acompanhar uma conversa em família ou falar ao telefone. Na volta, a fonoaudióloga faz os ajustes com você. Não há compromisso de compra.</p></li>
+      </ol>
+      <div class="say">
+        <div class="say__score">
+          <h3>O que dizem sobre a Opimed Órion (Setor Marista)</h3>
+          <p class="score"><b>4,9</b><span class="stars" role="img" aria-label="Nota 4,9 de 5"><i></i><i></i><i></i><i></i><i></i></span><span>62 avaliações no Google</span></p>
+        </div>
+        <figure class="review">
+          <blockquote>“A recepção foi impecável, desde o primeiro momento me senti muito acolhida.”</blockquote>
+          <figcaption><b>Danielly O.</b> · 2026 · Avaliação no Google</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · APARELHOS, TECNOLOGIA E MARCAS -->
+<section class="sec" id="aparelhos" aria-labelledby="aparelhos-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Aparelhos auditivos</p>
+        <h2 class="h2 rv" id="aparelhos-titulo">Conheça os formatos de aparelhos auditivos</h2>
+      </div>
+      <p class="lead rv" style="--i:1">Discretos, confortáveis e cheios de tecnologia. A fonoaudióloga indica o formato e o modelo adequados à sua audição e à sua rotina.</p>
+    </div>
+    <ul class="formats" role="list">
+      <li class="format rv"><div class="format__tile"><img src="../assets/img/signia-silk-ix-crop.webp" alt="Aparelho auditivo microcanal" width="516" height="260" loading="lazy"></div><h3><small>CIC</small>Microcanal</h3><p>Posicionado mais profundamente no canal auditivo, com aparência bastante discreta.</p></li>
+      <li class="format rv" style="--i:1"><div class="format__tile"><img src="../assets/img/widex-moment-xp.webp" alt="Aparelho auditivo intracanal" width="502" height="320" loading="lazy"></div><h3><small>ITC</small>Intracanal</h3><p>Acomodado na entrada do canal auditivo, com dimensões reduzidas.</p></li>
+      <li class="format rv" style="--i:2"><div class="format__tile"><img src="../assets/img/resound-nexia-crop.webp" alt="Aparelho auditivo receptor no canal" width="966" height="656" loading="lazy"></div><h3><small>RIC</small>Receptor no canal</h3><p>Corpo compacto atrás da orelha, com o receptor dentro do canal auditivo.</p></li>
+      <li class="format rv" style="--i:3"><div class="format__tile format__tile--photo"><img src="../assets/img/formato-bte.webp" alt="Aparelho auditivo retroauricular posicionado atrás da orelha" width="704" height="350" loading="lazy"></div><h3><small>BTE</small>Retroauricular</h3><p>Posicionado atrás da orelha, conectado ao canal por tubo ou molde.</p></li>
+    </ul>
+    <p class="note rv">A disponibilidade dos modelos varia por unidade.</p>
+
+    <div class="tech rv" id="tecnologia">
+      <div>
+        <div class="tech__head">
+          <p class="eyebrow">Tecnologia auditiva</p>
+          <h3>Tecnologia que faz a diferença no seu dia a dia</h3>
+        </div>
+        <ul class="tech__grid" role="list">
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-ia"/></svg></span><h4>Inteligência artificial*</h4><p>Ajuda o aparelho a se adaptar a diferentes ambientes sonoros.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-bateria"/></svg></span><h4>Recarregáveis</h4><p>Praticidade na rotina, sem troca de pilhas.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-bluetooth"/></svg></span><h4>Conectividade</h4><p>Integração com o celular e outros dispositivos compatíveis.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-app"/></svg></span><h4>Controle por aplicativo</h4><p>Ajuste o volume e escolha como ouvir em cada ambiente.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-gota"/></svg></span><h4>Resistência à água e à poeira*</h4><p>Mais tranquilidade com suor e umidade no dia a dia.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-ear"/></svg></span><h4>Discrição</h4><p>Formatos compactos e confortáveis.</p></li>
+          <li><span class="tech__icon" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h4>Garantia</h4><p>A equipe explica a cobertura e o prazo de cada modelo.</p></li>
+        </ul>
+        <p class="tech__note">Os recursos variam conforme o modelo e o fabricante. *Disponível em modelos selecionados.</p>
+      </div>
+      <div class="tech__prod" aria-hidden="true"><img src="../assets/img/hero-widex.webp" alt="" width="836" height="980" loading="lazy"></div>
+    </div>
+
+    <div class="multi rv" id="marcas">
+      <div>
+        <p class="eyebrow">Liberdade de escolha</p>
+        <h3>Experimente e compare aparelhos de marcas reconhecidas.</h3>
+        <p>Uma conversa em casa e um almoço em família podem exigir recursos diferentes. A fonoaudióloga ajuda você a comparar as opções para a sua rotina.</p>
+        <ul class="dots">
+          <li>Conheça as opções indicadas para a sua audição</li>
+          <li>Conte com acompanhamento fonoaudiológico</li>
+          <li>Escolha com segurança depois de experimentar</li>
+        </ul>
+      </div>
+      <div>
+        <div class="brands" role="list" aria-label="Marcas em Goiânia">
+          <div class="brand-tile brand-tile--widex" role="listitem"><img src="../assets/img/logo-widex-v2.webp" alt="Widex" width="360" height="180" loading="lazy"></div>
+          <div class="brand-tile" role="listitem"><img src="../assets/img/logo-signia.svg" alt="Signia" width="92" height="107" loading="lazy"></div>
+        </div>
+        <p class="note">Marcas e modelos disponíveis conforme o portfólio de cada unidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · NÍVEIS DE TECNOLOGIA -->
+<section class="sec sec--cream" id="niveis" aria-labelledby="niveis-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Níveis de tecnologia</p>
+        <h2 class="h2 rv" id="niveis-titulo">Do essencial ao avançado</h2>
+      </div>
+      <p class="lead rv" style="--i:1">Conversar a dois em casa, participar de uma reunião e acompanhar uma mesa cheia de amigos são situações diferentes. A fonoaudióloga ajuda a identificar os recursos que fazem sentido para a sua rotina.</p>
+    </div>
+
+    <div class="scale rv" aria-hidden="true">
+      <div class="scale__line"></div>
+      <ol><li>Essencial</li><li>Intermediária</li><li>Superior</li><li>Exclusiva</li></ol>
+    </div>
+
+    <!-- Comparador da V1: valores da tabela oficial Opimed publicada na LP Black 2026 (lp-v2.js, SITUATIONS). -->
+    <div class="compare rv">
+      <div class="compare__bar">
+        <div>
+          <h3>Compare os níveis por situação de escuta</h3>
+          <p>Toque nas situações da sua rotina.</p>
+        </div>
+        <p class="compare__verdict" id="verdict" aria-live="polite"></p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela de níveis de tecnologia por situação de escuta">
+        <table class="tbl" id="tbl">
+          <thead><tr><th scope="col">Situação de escuta</th><th scope="col" data-col="0"><span class="full">Essencial</span><span class="abbr" aria-hidden="true">Ess.</span></th><th scope="col" data-col="1"><span class="full">Intermediária</span><span class="abbr" aria-hidden="true">Int.</span></th><th scope="col" data-col="2"><span class="full">Superior</span><span class="abbr" aria-hidden="true">Sup.</span></th><th scope="col" data-col="3"><span class="full">Exclusiva</span><span class="abbr" aria-hidden="true">Exc.</span></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="note">Mais pontos, melhor desempenho. Traço: não indicado. A indicação final sai da avaliação auditiva.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · EXPERIÊNCIA GRATUITA DE 7 DIAS -->
+<section class="home-try" id="teste" aria-labelledby="teste-titulo">
+  <div class="home-try__panel on-dark">
+    <div class="home-try__text">
+      <p class="eyebrow rv">Experiência gratuita</p>
+      <h2 class="rv" id="teste-titulo"><em>7 dias</em> para experimentar ouvir melhor na sua rotina.</h2>
+      <p class="home-try__lead rv" style="--i:1">Leve o aparelho para casa e perceba como é usá-lo nos momentos que importam para você. Você decide depois, sem compromisso de compra.</p>
+      <ul class="week rv" style="--i:2" role="list" aria-label="Momentos para experimentar">
+        <li><svg aria-hidden="true"><use href="#w-family"/></svg>Conversas em família</li>
+        <li><svg aria-hidden="true"><use href="#w-tv"/></svg>Televisão</li>
+        <li><svg aria-hidden="true"><use href="#w-friends"/></svg>Encontros com amigos</li>
+        <li><svg aria-hidden="true"><use href="#w-music"/></svg>Música</li>
+        <li><svg aria-hidden="true"><use href="#w-work"/></svg>Trabalho</li>
+        <li><svg aria-hidden="true"><use href="#w-sun"/></svg>Passeios</li>
+        <li><svg aria-hidden="true"><use href="#w-phone"/></svg>Ligações</li>
+      </ul>
+      <div class="btn-row rv" style="--i:3">
+        <a class="btn btn--gold" href="#solicitar" data-cta="teste" data-intencao="teste">Quero experimentar gratuitamente</a>
+        <a class="btn btn--ghost-light" href="#" data-acao="whatsapp" data-cta="teste"><svg aria-hidden="true"><use href="#i-wa"/></svg>Tire suas dúvidas pelo WhatsApp</a>
+      </div>
+      <p class="home-try__legal rv" style="--i:3">A fonoaudióloga avalia sua audição, indica o aparelho e explica as condições antes de você começar.</p>
+    </div>
+    <div class="home-try__media rv" style="--i:1">
+      <div class="home-try__photo"><img class="ken" src="../assets/img/hero-casal.webp" alt="Casal dançando e sorrindo na sala de casa" width="1920" height="1002" loading="lazy"></div>
+      <div class="home-try__ring" aria-hidden="true"></div>
+      <p class="home-try__seven" aria-hidden="true"><b>7</b><span>dias grátis</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 · O JEITO OPIMED DE CUIDAR -->
+<section class="sec" id="cuidado" aria-labelledby="cuidado-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">O jeito Opimed de cuidar</p>
+        <h2 class="h2 rv" id="cuidado-titulo">Mais do que um aparelho auditivo, um cuidado com você.</h2>
+      </div>
+      <p class="lead rv" style="--i:1">A escolha começa com uma conversa sobre a sua audição. Depois, o que você percebe ao usar o aparelho orienta os ajustes.</p>
+    </div>
+    <ol class="steps" role="list" aria-label="Jornada de cuidado Opimed">
+      <li class="step rv"><span class="step__icon" aria-hidden="true"><svg><use href="#i-ear"/></svg></span><h3>Avaliação da audição</h3><p>A fonoaudióloga avalia sua audição e entende sua rotina.</p></li>
+      <li class="step rv" style="--i:1"><span class="step__icon" aria-hidden="true"><svg><use href="#i-layers"/></svg></span><h3>Escolha orientada</h3><p>Você conhece e compara as tecnologias indicadas para o seu caso.</p></li>
+      <li class="step rv" style="--i:2"><span class="step__icon" aria-hidden="true"><svg><use href="#i-heart"/></svg></span><h3>Experimente por 7 dias</h3><p>Use o aparelho em casa e nas suas atividades, gratuitamente.</p></li>
+      <li class="step rv" style="--i:3"><span class="step__icon" aria-hidden="true"><svg><use href="#i-tune"/></svg></span><h3>Adaptação e ajustes</h3><p>Conte como foi a experiência para a fonoaudióloga ajustar o aparelho com você.</p></li>
+      <li class="step rv" style="--i:4"><span class="step__icon" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3>Acompanhamento</h3><p>Depois da escolha, nossa equipe acompanha sua adaptação.</p></li>
+    </ol>
+    <aside class="after rv" aria-labelledby="after-titulo">
+      <div>
+        <h3 id="after-titulo">Depois da compra, a Opimed continua junto com você</h3>
+        <p>Você conta com retornos programados com fonoaudióloga para cuidar da sua adaptação.</p>
+      </div>
+      <ul class="dots">
+        <li>Ajustes conforme a sua adaptação</li>
+        <li>Limpeza e conferência dos aparelhos</li>
+        <li>Orientações e esclarecimento de dúvidas</li>
+        <li>Orientação sobre manutenção e assistência técnica</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- 09 · PARA A SUA FAMÍLIA -->
+<section class="sec sec--cream" id="familia" aria-labelledby="familia-titulo">
+  <div class="wrap family">
+    <div class="family__photo rv"><img src="../assets/img/familia-opimed.webp" alt="Duas gerações conversam à mesa." width="1400" height="935" loading="lazy"></div>
+    <div class="family__text">
+      <p class="eyebrow rv">Para a sua família</p>
+      <h2 class="h2 rv" id="familia-titulo">Está procurando aparelhos auditivos para alguém que você ama?</h2>
+      <p class="lead rv" style="--i:1">Muitas vezes, são os filhos e os netos que dão o primeiro passo.</p>
+      <p class="rv" style="--i:1">Você pode conversar com a equipe sobre a primeira visita e acompanhar seu familiar na avaliação. Em casa, vocês podem perceber juntos o que muda nas conversas.</p>
+      <div class="family__actions rv" style="--i:2">
+        <a class="btn btn--dark" href="#solicitar" data-cta="familia" data-pref-para="familiar" data-intencao="familiar">Prefiro receber contato</a>
+        <a class="link" href="#" data-acao="whatsapp" data-cta="familia">Conversar pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · DEPOIMENTOS DE PACIENTES -->
+<section class="sec" id="depoimentos" aria-labelledby="depo-titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">Depoimentos de pacientes</p>
+        <h2 class="h2 rv" id="depo-titulo">Histórias de quem escolheu a Opimed</h2>
+      </div>
+      <p class="lead rv" style="--i:1">Pacientes contam como foi conhecer, experimentar e se adaptar ao aparelho auditivo.</p>
+    </div>
+    <ul class="videos" role="list">
+      <li class="rv"><div class="video"><button type="button" data-yt="Zb3RKt5-QkU" aria-label="Assistir ao depoimento 1"><img src="../assets/img/depoimento-1.webp" alt="" width="540" height="960" loading="lazy"><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button></div></li>
+      <li class="rv" style="--i:1"><div class="video"><button type="button" data-yt="Y8iA9ATEmCM" aria-label="Assistir ao depoimento 2"><img src="../assets/img/depoimento-2.webp" alt="" width="540" height="960" loading="lazy"><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button></div></li>
+      <li class="rv" style="--i:2"><div class="video video--wide"><button type="button" data-yt="6LmeGzFNNFA" aria-label="Assistir ao depoimento 3"><img src="../assets/img/depoimento-3.jpg" alt="" width="1280" height="720" loading="lazy"><span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 11 · DÚVIDAS -->
+<section class="sec sec--cream" id="duvidas" aria-labelledby="faq-titulo">
+  <div class="wrap faq">
+    <div class="faq__intro">
+      <p class="eyebrow rv">Dúvidas frequentes</p>
+      <h2 class="h2 rv" id="faq-titulo">Dúvidas sobre aparelhos auditivos em Goiânia</h2>
+      <p class="rv">Não encontrou o que procurava? Nossa equipe pode ajudar.</p>
+      <a class="link rv" href="#" data-acao="whatsapp" data-cta="faq">Tire suas dúvidas pelo WhatsApp</a>
+    </div>
+    <div class="qa-list" id="faq">
+      <details class="qa rv" open data-faq="inicio"><summary>Onde encontrar aparelhos auditivos em Goiânia?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Na Opimed, em Goiânia. São duas unidades com equipe especializada para avaliar sua audição, orientar a escolha e acompanhar sua adaptação, com experiência gratuita por 7 dias.</p></div></details>
+      <details class="qa rv" data-faq="unidades"><summary>Quais são as unidades da Opimed em Goiânia?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Você encontra a Opimed Setor Oeste, na Av. República do Líbano, e a Opimed Órion (Setor Marista), na Av. Mutirão, no Térreo 3 do complexo. Os horários, os telefones e a rota de cada uma estão na seção de unidades desta página.</p></div></details>
+      <details class="qa rv" data-faq="estacionar"><summary>Onde posso estacionar?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>No Setor Oeste, o estacionamento da loja é gratuito para todos e tem vaga reservada para pessoas idosas. A Opimed tem convênio com estacionamentos em frente ao Órion. Antes da visita, fale com a equipe para saber onde estacionar e como usar a cortesia.</p></div></details>
+      <details class="qa rv" data-faq="cadeira"><summary>As unidades têm cadeira de rodas?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Sim. As duas unidades têm cadeira de rodas disponível. No Setor Oeste, a entrada é térrea e sem degraus. No Órion, a loja fica no Térreo 3, com acesso por elevador.</p></div></details>
+      <details class="qa rv"><summary>Posso experimentar antes de comprar?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Sim. Após a avaliação, você pode levar o aparelho indicado para casa por 7 dias, gratuitamente e sem compromisso de compra.</p></div></details>
+      <details class="qa rv"><summary>Como funciona o período de sete dias?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Leve o aparelho para casa e observe como é conversar, assistir à TV ou participar de um encontro com amigos. A equipe orienta o uso, faz os ajustes necessários e explica as condições da experiência antes do início.</p></div></details>
+      <details class="qa rv"><summary>Quanto custa um aparelho auditivo?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>O valor depende do formato, do nível de tecnologia e da indicação para cada pessoa. Existem diferentes formas de pagamento, incluindo o Crédito Acessibilidade, uma linha de financiamento para tecnologias assistivas. A equipe apresenta as opções depois da avaliação.</p></div></details>
+      <details class="qa rv"><summary>Com quais marcas a Opimed trabalha?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Em Goiânia, a Opimed trabalha com aparelhos auditivos Widex e Signia. Com o acompanhamento da fonoaudióloga, você pode experimentar e comparar as opções disponíveis na unidade antes de escolher.</p></div></details>
+      <details class="qa rv"><summary>Como saber qual aparelho é adequado para mim?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>A indicação depende da avaliação auditiva, da sua rotina e das suas preferências. A fonoaudióloga apresenta as opções adequadas e você experimenta antes de decidir.</p></div></details>
+      <details class="qa rv"><summary>Existem aparelhos recarregáveis e com inteligência artificial?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Sim. Há modelos recarregáveis e modelos com recursos de inteligência artificial que se adaptam aos ambientes sonoros. Os recursos variam conforme o modelo e o fabricante.</p></div></details>
+      <details class="qa rv"><summary>Como funciona o acompanhamento após a compra?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Você tem retornos programados com fonoaudióloga para avaliar a adaptação, fazer ajustes, limpar e conferir os aparelhos e tirar dúvidas.</p></div></details>
+      <details class="qa rv"><summary>Posso solicitar atendimento para um familiar?<span class="pm" aria-hidden="true"></span></summary><div class="qa__a"><p>Sim. No formulário, indique que o atendimento é para um familiar e informe seus dados de contato. Nossa equipe orienta vocês desde a primeira conversa até a experiência com os aparelhos auditivos.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · PEDIR RETORNO EM GOIÂNIA -->
+<section class="sec" id="solicitar" aria-labelledby="solicitar-titulo">
+  <div class="wrap">
+    <div class="coupon rv">
+      <span class="coupon__notch coupon__notch--t" aria-hidden="true"></span>
+      <span class="coupon__notch coupon__notch--b" aria-hidden="true"></span>
+      <div class="coupon__left">
+        <div>
+          <p class="eyebrow">Experimente grátis</p>
+          <h2 class="h2" id="solicitar-titulo">Experimente aparelhos auditivos em Goiânia</h2>
+          <p>Deixe seu contato para receber uma mensagem da equipe ou fale com a gente pelo WhatsApp.</p>
+          <ul class="dots">
+            <li>7 dias para experimentar gratuitamente</li>
+            <li>Acompanhamento fonoaudiológico</li>
+            <li id="assur-unidades">Unidades no Setor Oeste e no Órion (Setor Marista)</li>
+          </ul>
+        </div>
+        <div class="coupon__alt">
+          <p>Prefere iniciar a conversa?</p>
+          <a class="btn btn--dark" href="#" data-acao="whatsapp" data-cta="conversao"><svg aria-hidden="true"><use href="#i-wa"/></svg>Tire suas dúvidas pelo WhatsApp</a>
+        </div>
+      </div>
+      <div class="coupon__right">
+        <p class="form-title">Quero receber contato</p>
+        <p class="form-hint">Vamos responder pelo WhatsApp.</p>
+        <!-- [INTEGRAÇÃO] Envio por lp-v2.js (OPIMED_CIDADE.endpointLead). Só confirma depois do aceite do sistema; em erro, os dados ficam preenchidos. -->
+        <form class="form" id="lead-form" action="obrigado.html" novalidate autocomplete="on">
+          <div class="field">
+            <label for="f-nome">Nome *</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" required maxlength="120" aria-describedby="f-nome-erro">
+            <p class="field__error" id="f-nome-erro" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-tel">WhatsApp *</label>
+            <input id="f-tel" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="16" placeholder="(62) 00000-0000" aria-describedby="f-tel-dica f-tel-erro">
+            <p class="field__hint" id="f-tel-dica">Inclua o DDD, mesmo que seja de outra cidade.</p>
+            <p class="field__error" id="f-tel-erro" hidden></p>
+          </div>
+          <div class="field" id="field-unidade">
+            <label for="f-unidade">Unidade de preferência <span class="opt">(opcional)</span></label>
+            <select id="f-unidade" name="unidade">
+              <option value="">Selecione uma unidade</option>
+              <option value="setor-oeste">Setor Oeste</option>
+              <option value="setor-marista">Órion (Setor Marista)</option>
+              <option value="orientacao">Quero ajuda para escolher</option>
+            </select>
+          </div>
+          <fieldset class="field">
+            <legend>Para quem é o atendimento? <span class="opt">(opcional)</span></legend>
+            <div class="seg">
+              <label><input type="radio" name="para_quem" value="para_mim"><span>Para mim</span></label>
+              <label><input type="radio" name="para_quem" value="familiar"><span>Para um familiar</span></label>
+            </div>
+            <p class="field__hint" id="f-para-dica" hidden>Use os seus dados de contato. Não é preciso informar dados do seu familiar.</p>
+          </fieldset>
+          <!-- Contexto de aquisição, sem dados pessoais: cidade, unidade de origem, intenção, versão e parâmetros de campanha -->
+          <div id="campos-contexto" hidden></div>
+          <div class="hp" aria-hidden="true"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn--dark" type="submit" id="f-submit">Quero receber contato</button>
+          <p class="form__legal">Usaremos seus dados para responder à sua solicitação, conforme a <a href="#" data-link="politica">Política de Privacidade da Opimed</a>. A equipe combina a data da visita com você.</p>
+          <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="../assets/img/logo-opimed.png" alt="Opimed Aparelhos Auditivos" width="560" height="280" loading="lazy">
+        <p class="foot-claim">Avaliação, orientação, experiência gratuita e acompanhamento em cada etapa da adaptação.</p>
+      </div>
+      <div>
+        <h3 id="footer-units-title">Unidades em Goiânia</h3>
+        <ul class="foot-list" role="list" id="footer-units">
+          <li data-unit="setor-oeste"><strong>Opimed Setor Oeste</strong><br>Av. República do Líbano, 1775, Setor Oeste</li>
+          <li data-unit="setor-marista"><strong>Opimed Órion (Setor Marista)</strong><br>Órion Business &amp; Health Complex, Térreo 3<br>Av. Mutirão, 2653, Setor Marista</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Central de atendimento</h3>
+        <a class="foot-phone" href="tel:08001001989" data-acao="telefone" data-unidade="" data-cta="rodape">0800 100 1989</a>
+        <ul class="foot-list" role="list">
+          <li><a href="#" data-link="politica">Política de Privacidade</a></li>
+          <li><a href="#" data-link="institucional">Informações institucionais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <p>Aparelhos auditivos são produtos para a saúde. A indicação depende de avaliação por profissional habilitado.</p>
+      <p>Imagens ilustrativas. Os recursos variam conforme o modelo e o fabricante.</p>
+      <p>© 2026 Opimed. Todos os direitos reservados.</p>
+      <p class="foot-credits">Fotos de Goiânia: Laczkowski (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener" target="_blank">CC BY-SA 4.0</a>) e Emerson Júnior G. S. Figueiredo (<a href="https://creativecommons.org/licenses/by/2.0" rel="noopener" target="_blank">CC BY 2.0</a>), via Wikimedia Commons.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-acao="whatsapp" data-cta="flutuante" aria-label="Tire suas dúvidas pelo WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<div class="sticky-cta" id="sticky-cta" aria-hidden="true" inert>
+  <a class="btn btn--gold" href="#solicitar" data-cta="sticky" data-intencao="teste">Quero experimentar grátis</a>
+  <a class="btn btn--wa" href="#" data-acao="whatsapp" data-cta="sticky" aria-label="Tire suas dúvidas pelo WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/lp-v2.js?v=1" defer></script>
+</body>
+</html>
