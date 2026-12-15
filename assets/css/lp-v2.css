@@ -222,18 +222,17 @@ figure,blockquote{margin:0}
 .visit li:not(:last-child)::after{content:"";position:absolute;top:calc((var(--step-size) - 2px) / 2);left:calc(var(--step-size) / 2);width:calc(100% + var(--step-gap));height:2px;background:var(--gold)}
 .visit h3{font-size:clamp(1.15rem,1.35vw,1.3rem);letter-spacing:-.02em;line-height:1.25}
 .visit p{font-size:1.02rem;color:var(--ink-2)}
-.say{margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
-.say__score{background:var(--night);color:#fff;border-radius:var(--radius);padding:clamp(24px,2.4vw,34px);display:flex;flex-direction:column;gap:10px}
+.say{margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px}
+.say__score,.review{background:var(--paper);border:1px solid rgba(37,32,33,.12);border-radius:var(--radius);padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;gap:10px}
 .say__score h3{font-size:1.1rem;letter-spacing:-.01em}
-.score{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:auto;font-size:var(--t-small);color:var(--on-night-2)}
-.score b{font-weight:700;font-size:2.4rem;line-height:1;letter-spacing:-.03em;color:#fff}
-.stars{display:flex;gap:5px}
-.stars i{width:13px;height:13px;border-radius:50%;background:var(--gold)}
-.stars i.half{background:linear-gradient(90deg,var(--gold) 50%,rgba(255,255,255,.25) 50%)}
-.review{background:var(--paper);border-radius:var(--radius);padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;justify-content:center;gap:14px}
-.review blockquote{font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.45;letter-spacing:-.015em;font-weight:500}
-.review figcaption{font-size:var(--t-small);color:var(--ink-2)}
-.review figcaption b{color:var(--ink);font-weight:700}
+.say__score p{color:var(--ink-2)}
+.say__score .link{align-self:flex-start;margin-top:auto}
+.review{gap:16px;box-shadow:0 8px 24px -20px rgba(37,32,33,.35)}
+.review figcaption{display:flex;align-items:center;gap:12px;font-size:var(--t-small)}
+.review figcaption b{display:block;font-weight:700}
+.review figcaption a{color:var(--ink-2);font-size:.875rem}
+.review__avatar{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%;background:var(--cream);font-weight:700}
+.review blockquote{font-size:1.05rem;line-height:1.55;color:var(--ink-2)}
 
 /* ==========================================================================
    05 · Aparelhos: formatos, tecnologia e marcas
