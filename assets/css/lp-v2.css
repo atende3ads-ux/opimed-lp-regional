@@ -216,9 +216,10 @@ figure,blockquote{margin:0}
 .tab{min-height:46px;padding:0 22px;border:0;border-radius:var(--pill);background:transparent;font-weight:600;font-size:1rem;color:var(--ink-2);transition:background-color .25s var(--ease),color .25s var(--ease)}
 .tab:hover{color:var(--ink)}
 .tab[aria-selected="true"]{background:var(--night);color:#fff}
-.visit{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;counter-reset:v}
-.visit li{background:var(--paper);border-radius:var(--radius);padding:clamp(24px,2.4vw,34px);display:flex;flex-direction:column;gap:12px}
-.visit li::before{counter-increment:v;content:"0" counter(v);align-self:flex-start;display:inline-flex;align-items:center;min-height:34px;padding:0 15px;border-radius:var(--pill);background:var(--gold);font-weight:700;font-size:.9rem;margin-bottom:10px}
+.visit{--step-size:42px;--step-gap:clamp(24px,4vw,64px);list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--step-gap);counter-reset:v;padding-block:10px 26px}
+.visit li{position:relative;display:flex;flex-direction:column;gap:12px}
+.visit li::before{counter-increment:v;content:"0" counter(v);position:relative;z-index:1;align-self:flex-start;display:grid;place-items:center;width:var(--step-size);height:var(--step-size);border-radius:50%;background:var(--gold);font-weight:700;font-size:.9rem;margin-bottom:10px}
+.visit li:not(:last-child)::after{content:"";position:absolute;top:calc((var(--step-size) - 2px) / 2);left:calc(var(--step-size) / 2);width:calc(100% + var(--step-gap));height:2px;background:var(--gold)}
 .visit h3{font-size:clamp(1.15rem,1.35vw,1.3rem);letter-spacing:-.02em;line-height:1.25}
 .visit p{font-size:1.02rem;color:var(--ink-2)}
 .say{margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
@@ -505,8 +506,10 @@ figure,blockquote{margin:0}
 @media (max-width:960px){
   .sec-head{grid-template-columns:1fr;align-items:start}
   .tech__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .visit{grid-template-columns:1fr}
-  .visit li::before{margin-bottom:0}
+  .visit{--step-gap:26px;grid-template-columns:1fr}
+  .visit li{min-height:var(--step-size);padding-inline-start:calc(var(--step-size) + 18px)}
+  .visit li::before{position:absolute;top:0;left:0;margin-bottom:0}
+  .visit li:not(:last-child)::after{top:calc(var(--step-size) / 2);left:calc((var(--step-size) - 2px) / 2);width:2px;height:calc(100% + var(--step-gap))}
   .say{grid-template-columns:1fr}
   .multi{grid-template-columns:1fr}
   .after{grid-template-columns:1fr}
