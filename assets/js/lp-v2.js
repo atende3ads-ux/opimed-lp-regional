@@ -35,11 +35,6 @@
     }, { rootMargin: '-' + head.offsetHeight + 'px 0px 0px 0px' }).observe(hero);
   }
 
-  /* No celular a lente fica no pé da primeira dobra, acima da faixa de diferenciais */
-  var facts = $('.hero__facts');
-  function medeFaixa() { if (hero && facts) hero.style.setProperty('--facts-h', facts.offsetHeight + 'px'); }
-  medeFaixa(); window.addEventListener('resize', medeFaixa);
-
   /* ---------- Entradas por seção ---------- */
   var pending = $$('.rv');
   if (reduce) { pending.forEach(function (el) { el.classList.add('in'); }); pending = []; }
